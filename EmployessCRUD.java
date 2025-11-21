@@ -8,7 +8,7 @@ public class EmployeeCRUD {
         return DriverManager.getConnection(
             "jdbc:mysql://localhost:3306/company",
             "root",
-            "yourpassword"
+            "200912"
         );
     }
 
